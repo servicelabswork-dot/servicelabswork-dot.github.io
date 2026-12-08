@@ -15,23 +15,35 @@ El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), des
 ## 🛠️ Tecnologías Utilizadas
 
 * **HTML5** semántico.
-* **Tailwind CSS** (vía CDN para un prototipado rápido).
+* **Tailwind CSS v4** (compilado y minificado a CSS estático mediante `@tailwindcss/cli`).
 * **CSS3** (Variables globales para el esquema de colores y scrollbar personalizado).
 * **Web3Forms** (API para el procesamiento del formulario de contacto).
 * **Google Fonts:** `Inter` (texto general) y `JetBrains Mono` (acentos técnicos).
-* **Material Symbols Outlined** (Iconografía).
+* **Íconos SVG inline** (sin fuentes externas ni bloqueo de renderizado).
 
 ## 📁 Estructura del Proyecto
 
 ```text
 ├── assets/
-│   ├── logo.ico             # Favicon del sitio
+│   ├── logo.ico             # Favicon optimizado (16x16, 32x32, 48x48)
 │   ├── logo.jpeg            # Imagen de marca para redes sociales
 │   └── videos/
 │       └── videoPagina.mp4  # Video de presentación en la sección principal
 ├── css/
-│   └── index.css            # Variables globales y estilos personalizados
+│   ├── input.css            # Fuente de estilos (Tailwind + variables y estilos base)
+│   └── index.css            # Hoja de estilos compilada y minificada para producción
+├── .gitignore               # Exclusión de node_modules
 ├── index.html               # Estructura principal de la página
 ├── LICENSE                  # Licencia MIT
+├── package.json             # Scripts y dependencias de compilación CSS
 └── readme.md                # Documentación del proyecto
+```
+
+## 🔧 Compilación de estilos
+
+Tras modificar clases en `index.html` o estilos en `css/input.css`, regenera `css/index.css` ejecutando:
+
+```bash
+npm install
+npm run build:css
 ```
