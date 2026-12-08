@@ -38,20 +38,25 @@ if (menuToggle && mobileMenu && menuIconOpen && menuIconClose) {
 }
 
 // Acordeón exclusivo para Preguntas Frecuentes (FAQ)
+let refreshScrollSpy = () => {};
+
 const faqItems = document.querySelectorAll("#faq details");
 faqItems.forEach((item) => {
 	item.addEventListener("toggle", () => {
-		if (!item.open) return;
-		faqItems.forEach((other) => {
-			if (other !== item && other.open) {
-				other.open = false;
-			}
-		});
+		if (item.open) {
+			faqItems.forEach((other) => {
+				if (other !== item && other.open) {
+					other.open = false;
+				}
+			});
+		}
+		refreshScrollSpy();
 	});
 });
 
 // Seguimiento de sección activa en la barra de navegación (Scroll-Spy)
 const header = document.querySelector("header");
+const headerBar = header ? header.firstElementChild : null;
 const desktopNavLinks = Array.from(
 	document.querySelectorAll('nav[aria-label="Navegación principal"] a[href^="#"]'),
 );
@@ -114,7 +119,7 @@ if (trackedSections.length > 0 && (desktopNavLinks.length > 0 || mobileNavLinks.
 	};
 
 	const computeActiveSection = () => {
-		const headerHeight = header ? header.offsetHeight : 80;
+		const headerHeight = headerBar ? headerBar.offsetHeight : 80;
 		const scrollAnchor = window.scrollY + headerHeight + 100;
 		const nearBottom =
 			window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
@@ -125,7 +130,8 @@ if (trackedSections.length > 0 && (desktopNavLinks.length > 0 || mobileNavLinks.
 			activeId = trackedSections[trackedSections.length - 1].id;
 		} else {
 			for (const section of trackedSections) {
-				if (scrollAnchor >= section.offsetTop) {
+				const sectionTop = section.getBoundingClientRect().top + window.scrollY;
+				if (scrollAnchor >= sectionTop) {
 					activeId = section.id;
 				}
 			}
@@ -146,10 +152,28 @@ if (trackedSections.length > 0 && (desktopNavLinks.length > 0 || mobileNavLinks.
 		});
 	};
 
+	refreshScrollSpy = onScrollOrResize;
 	window.addEventListener("scroll", onScrollOrResize, { passive: true });
 	window.addEventListener("resize", onScrollOrResize, { passive: true });
 	computeActiveSection();
 }
+
+// Mensajes de validación personalizados del formulario
+const validationMessages = {
+	"contact-name": "Por favor, ingresa tu nombre completo.",
+	"contact-email": "Por favor, ingresa un correo electrónico válido.",
+	"contact-phone": "Por favor, ingresa tu número de teléfono.",
+	"contact-equipment": "Por favor, especifica el tipo de equipo a reparar.",
+	"contact-problem":
+		"Por favor, cuéntanos brevemente cuál es el problema del equipo.",
+};
+
+Object.entries(validationMessages).forEach(([fieldId, message]) => {
+	const field = document.getElementById(fieldId);
+	if (!field) return;
+	field.addEventListener("invalid", () => field.setCustomValidity(message));
+	field.addEventListener("input", () => field.setCustomValidity(""));
+});
 
 // Envío asíncrono del formulario de contacto (Web3Forms)
 const contactForm = document.getElementById("contact-form");

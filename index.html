@@ -66,9 +66,14 @@
 			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap"
 			rel="stylesheet" />
 
+		<meta name="theme-color" content="#0b1120" />
 		<link rel="stylesheet" href="./css/index.css" />
 		<link rel="icon" href="./assets/logo.ico" type="image/x-icon" />
 		<link rel="shortcut icon" href="./assets/logo.ico" type="image/x-icon" />
+		<link
+			rel="apple-touch-icon"
+			sizes="180x180"
+			href="./assets/apple-touch-icon.png" />
 		<script type="application/ld+json">
 			{
 				"@context": "https://schema.org",
@@ -146,6 +151,7 @@
 						alt="LabsWork"
 						width="466"
 						height="214"
+						decoding="async"
 						class="h-10 md:h-11 w-auto object-contain drop-shadow-[0_2px_8px_rgba(59,130,246,0.25)] group-hover:scale-105 transition-transform" />
 				</a>
 				<nav class="hidden md:flex items-center gap-8" aria-label="Navegación principal">
@@ -1081,13 +1087,7 @@
 												placeholder="Juan Pérez"
 												type="text"
 												autocomplete="name"
-												required
-												oninvalid="
-													this.setCustomValidity(
-														'Por favor, ingresa tu nombre completo.',
-													)
-												"
-												oninput="this.setCustomValidity('')" />
+												required />
 										</div>
 
 										<div class="space-y-2">
@@ -1103,13 +1103,7 @@
 												placeholder="juan@empresa.com"
 												type="email"
 												autocomplete="email"
-												required
-												oninvalid="
-													this.setCustomValidity(
-														'Por favor, ingresa un correo electrónico válido.',
-													)
-												"
-												oninput="this.setCustomValidity('')" />
+												required />
 										</div>
 
 										<div class="space-y-2">
@@ -1125,13 +1119,7 @@
 												placeholder="11 1234-5678"
 												type="tel"
 												autocomplete="tel"
-												required
-												oninvalid="
-													this.setCustomValidity(
-														'Por favor, ingresa tu número de teléfono.',
-													)
-												"
-												oninput="this.setCustomValidity('')" />
+												required />
 										</div>
 
 										<div class="space-y-2">
@@ -1146,13 +1134,7 @@
 												name="equipment"
 												placeholder="ej. Centrífuga Biomédica"
 												type="text"
-												required
-												oninvalid="
-													this.setCustomValidity(
-														'Por favor, especifica el tipo de equipo a reparar.',
-													)
-												"
-												oninput="this.setCustomValidity('')" />
+												required />
 										</div>
 									</div>
 
@@ -1168,13 +1150,7 @@
 											name="message"
 											placeholder="Describe la falla técnica..."
 											rows="4"
-											required
-											oninvalid="
-												this.setCustomValidity(
-													'Por favor, cuéntanos brevemente cuál es el problema del equipo.',
-												)
-											"
-											oninput="this.setCustomValidity('')"></textarea>
+											required></textarea>
 									</div>
 
 									<button
@@ -1207,6 +1183,8 @@
 						alt="LabsWork"
 						width="466"
 						height="214"
+						loading="lazy"
+						decoding="async"
 						class="h-10 w-auto object-contain drop-shadow-[0_2px_8px_rgba(59,130,246,0.2)]" />
 				</a>
 				<div

@@ -25,8 +25,8 @@ El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), des
 
 ```text
 ├── assets/
+│   ├── apple-touch-icon.png # Ícono 180x180 para accesos directos en iOS/móviles
 │   ├── logo.ico             # Favicon optimizado (16x16, 32x32, 48x48)
-│   ├── logo.jpeg            # Recurso de logotipo original
 │   ├── logo.png             # Logotipo oficial sin fondo para header y footer
 │   ├── og-image.png         # Imagen Open Graph (1200x630) para redes sociales
 │   └── videos/
