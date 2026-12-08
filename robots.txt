@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://servicelabswork-dot.github.io/sitemap.xml

@@ -26,7 +26,8 @@ El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), des
 ```text
 ├── assets/
 │   ├── logo.ico             # Favicon optimizado (16x16, 32x32, 48x48)
-│   ├── logo.jpeg            # Imagen de marca para redes sociales
+│   ├── logo.jpeg            # Recurso de logotipo original
+│   ├── og-image.png         # Imagen Open Graph (1200x630) para redes sociales
 │   └── videos/
 │       └── videoPagina.mp4  # Video de presentación en la sección principal
 ├── css/
@@ -36,7 +37,9 @@ El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), des
 ├── index.html               # Estructura principal de la página
 ├── LICENSE                  # Licencia MIT
 ├── package.json             # Scripts y dependencias de compilación CSS
-└── readme.md                # Documentación del proyecto
+├── readme.md                # Documentación del proyecto
+├── robots.txt               # Directivas de rastreo para buscadores
+└── sitemap.xml              # Mapa del sitio para indexación SEO
 ```
 
 ## 🔧 Compilación de estilos

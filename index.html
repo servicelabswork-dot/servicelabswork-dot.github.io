@@ -19,6 +19,7 @@
 		<meta name="author" content="LabsWork" />
 		<meta name="robots" content="index, follow" />
 		<meta name="language" content="Spanish" />
+		<link rel="canonical" href="https://servicelabswork-dot.github.io/" />
 
 		<meta name="geo.region" content="AR-B" />
 		<meta name="geo.placename" content="Luis Guillón" />
@@ -26,6 +27,7 @@
 		<meta name="ICBM" content="-34.8085, -58.4521" />
 
 		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="LabsWork" />
 		<meta property="og:url" content="https://servicelabswork-dot.github.io/" />
 		<meta
 			property="og:title"
@@ -35,7 +37,12 @@
 			content="Devolvemos la funcionalidad a tus equipos más críticos. Especialistas en microelectrónica y sistemas de alta complejidad." />
 		<meta
 			property="og:image"
-			content="https://servicelabswork-dot.github.io/assets/logo.jpeg" />
+			content="https://servicelabswork-dot.github.io/assets/og-image.png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta
+			property="og:image:alt"
+			content="LabsWork - Servicio Técnico para Equipos de Alta Tecnología en Luis Guillón, Buenos Aires" />
 		<meta property="og:locale" content="es_AR" />
 
 		<meta name="twitter:card" content="summary_large_image" />
@@ -48,7 +55,10 @@
 			content="Servicio técnico especializado en reparación a nivel componente y mantenimiento de equipos." />
 		<meta
 			name="twitter:image"
-			content="https://servicelabswork-dot.github.io/assets/logo.jpeg" />
+			content="https://servicelabswork-dot.github.io/assets/og-image.png" />
+		<meta
+			name="twitter:image:alt"
+			content="LabsWork - Servicio Técnico para Equipos de Alta Tecnología" />
 
 		<link href="https://fonts.googleapis.com" rel="preconnect" />
 		<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
@@ -57,18 +67,109 @@
 			rel="stylesheet" />
 
 		<link rel="stylesheet" href="./css/index.css" />
+		<link rel="icon" href="./assets/logo.ico" type="image/x-icon" />
 		<link rel="shortcut icon" href="./assets/logo.ico" type="image/x-icon" />
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "LocalBusiness",
+				"name": "LabsWork",
+				"description": "Servicio técnico especializado en reparación a nivel componente, microsoldadura, fabricación de piezas y mantenimiento de equipos de laboratorio.",
+				"url": "https://servicelabswork-dot.github.io/",
+				"image": "https://servicelabswork-dot.github.io/assets/og-image.png",
+				"telephone": "+54-9-11-3227-5161",
+				"email": "service.labswork@gmail.com",
+				"address": {
+					"@type": "PostalAddress",
+					"streetAddress": "Juan de Garay 1973",
+					"addressLocality": "Luis Guillón",
+					"addressRegion": "Buenos Aires",
+					"addressCountry": "AR"
+				},
+				"geo": {
+					"@type": "GeoCoordinates",
+					"latitude": -34.8085,
+					"longitude": -58.4521
+				},
+				"areaServed": {
+					"@type": "AdministrativeArea",
+					"name": "Buenos Aires, Argentina"
+				},
+				"hasOfferCatalog": {
+					"@type": "OfferCatalog",
+					"name": "Servicios Especializados",
+					"itemListElement": [
+						{
+							"@type": "Offer",
+							"itemOffered": {
+								"@type": "Service",
+								"name": "Reparación y Mantenimiento de Equipos de Laboratorio"
+							}
+						},
+						{
+							"@type": "Offer",
+							"itemOffered": {
+								"@type": "Service",
+								"name": "Fabricación de Piezas CNC, Torno e Impresión 3D"
+							}
+						},
+						{
+							"@type": "Offer",
+							"itemOffered": {
+								"@type": "Service",
+								"name": "Electrónica, Microsoldadura y Reparación de Placas PCB"
+							}
+						},
+						{
+							"@type": "Offer",
+							"itemOffered": {
+								"@type": "Service",
+								"name": "Puesta en Marcha y Asesoría Técnica"
+							}
+						}
+					]
+				}
+			}
+		</script>
 	</head>
 	<body class="selection:bg-blue-900 selection:text-blue-100">
 		<header
 			class="sticky top-0 z-50 bg-[var(--bg-main)]/95 backdrop-blur-sm border-b border-[var(--border-color)]">
 			<div
 				class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-				<div class="flex items-center gap-2">
+				<a
+					href="#"
+					class="flex items-center gap-2.5 group"
+					aria-label="LabsWork - Inicio">
+					<svg
+						class="w-7 h-7 text-[var(--accent)] group-hover:scale-105 transition-transform"
+						viewBox="0 0 32 32"
+						fill="none"
+						aria-hidden="true">
+						<rect
+							x="2"
+							y="2"
+							width="28"
+							height="28"
+							rx="4"
+							stroke="currentColor"
+							stroke-width="2" />
+						<path
+							d="M12 8h8M13 8v5.5L8.8 21a2 2 0 0 0 1.75 3h10.9a2 2 0 0 0 1.75-3L19 13.5V8"
+							stroke="#f8fafc"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round" />
+						<path
+							d="M11 19h10"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round" />
+					</svg>
 					<span class="font-bold tracking-tighter text-xl text-white uppercase"
-						>LabsWork</span
+						>Labs<span class="text-[var(--accent)]">Work</span></span
 					>
-				</div>
+				</a>
 				<nav class="hidden md:flex items-center gap-8" aria-label="Navegación principal">
 					<a
 						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
@@ -839,12 +940,39 @@
 		<footer class="bg-[#020617] py-12 border-t border-[var(--border-color)]">
 			<div
 				class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
-				<div
-					class="flex items-center gap-2 opacity-80 hover:opacity-100 transition-opacity">
+				<a
+					href="#"
+					class="flex items-center gap-2.5 opacity-80 hover:opacity-100 transition-opacity"
+					aria-label="Volver arriba - LabsWork">
+					<svg
+						class="w-6 h-6 text-[var(--accent)]"
+						viewBox="0 0 32 32"
+						fill="none"
+						aria-hidden="true">
+						<rect
+							x="2"
+							y="2"
+							width="28"
+							height="28"
+							rx="4"
+							stroke="currentColor"
+							stroke-width="2" />
+						<path
+							d="M12 8h8M13 8v5.5L8.8 21a2 2 0 0 0 1.75 3h10.9a2 2 0 0 0 1.75-3L19 13.5V8"
+							stroke="#f8fafc"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round" />
+						<path
+							d="M11 19h10"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round" />
+					</svg>
 					<span class="font-bold tracking-tighter text-lg text-white uppercase"
-						>LabsWork</span
+						>Labs<span class="text-[var(--accent)]">Work</span></span
 					>
-				</div>
+				</a>
 				<div
 					class="text-[11px] font-mono text-[var(--text-muted)] tracking-wider text-center md:text-right">
 					© <span id="year"></span> TODOS LOS DERECHOS RESERVADOS
