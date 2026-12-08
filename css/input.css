@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @source "../index.html";
+@source "../js/index.js";
 
 @theme {
 	--font-sans: "Inter", sans-serif;

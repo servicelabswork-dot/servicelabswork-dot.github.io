@@ -27,12 +27,16 @@ El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), des
 ├── assets/
 │   ├── logo.ico             # Favicon optimizado (16x16, 32x32, 48x48)
 │   ├── logo.jpeg            # Recurso de logotipo original
+│   ├── logo.png             # Logotipo oficial sin fondo para header y footer
 │   ├── og-image.png         # Imagen Open Graph (1200x630) para redes sociales
 │   └── videos/
-│       └── videoPagina.mp4  # Video de presentación en la sección principal
+│       ├── videoPagina.mp4  # Video optimizado de presentación en la sección principal
+│       └── videoPoster.jpg  # Imagen de vista previa (poster) del video
 ├── css/
 │   ├── input.css            # Fuente de estilos (Tailwind + variables y estilos base)
 │   └── index.css            # Hoja de estilos compilada y minificada para producción
+├── js/
+│   └── index.js             # Menú móvil, FAQ exclusivo, scroll-spy y envío del formulario
 ├── .gitignore               # Exclusión de node_modules
 ├── index.html               # Estructura principal de la página
 ├── LICENSE                  # Licencia MIT

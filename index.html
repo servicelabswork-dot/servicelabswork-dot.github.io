@@ -139,55 +139,33 @@
 				class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
 				<a
 					href="#"
-					class="flex items-center gap-2.5 group"
+					class="flex items-center group shrink-0"
 					aria-label="LabsWork - Inicio">
-					<svg
-						class="w-7 h-7 text-[var(--accent)] group-hover:scale-105 transition-transform"
-						viewBox="0 0 32 32"
-						fill="none"
-						aria-hidden="true">
-						<rect
-							x="2"
-							y="2"
-							width="28"
-							height="28"
-							rx="4"
-							stroke="currentColor"
-							stroke-width="2" />
-						<path
-							d="M12 8h8M13 8v5.5L8.8 21a2 2 0 0 0 1.75 3h10.9a2 2 0 0 0 1.75-3L19 13.5V8"
-							stroke="#f8fafc"
-							stroke-width="2"
-							stroke-linecap="round"
-							stroke-linejoin="round" />
-						<path
-							d="M11 19h10"
-							stroke="currentColor"
-							stroke-width="2"
-							stroke-linecap="round" />
-					</svg>
-					<span class="font-bold tracking-tighter text-xl text-white uppercase"
-						>Labs<span class="text-[var(--accent)]">Work</span></span
-					>
+					<img
+						src="./assets/logo.png"
+						alt="LabsWork"
+						width="466"
+						height="214"
+						class="h-10 md:h-11 w-auto object-contain drop-shadow-[0_2px_8px_rgba(59,130,246,0.25)] group-hover:scale-105 transition-transform" />
 				</a>
 				<nav class="hidden md:flex items-center gap-8" aria-label="Navegación principal">
 					<a
-						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
+						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] pb-1 border-b-2 border-transparent transition-colors"
 						href="#about"
 						>Sobre Nosotros</a
 					>
 					<a
-						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
+						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] pb-1 border-b-2 border-transparent transition-colors"
 						href="#services"
 						>Servicios</a
 					>
 					<a
-						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
+						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] pb-1 border-b-2 border-transparent transition-colors"
 						href="#how-we-work"
 						>Cómo Trabajamos</a
 					>
 					<a
-						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
+						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] pb-1 border-b-2 border-transparent transition-colors"
 						href="#faq"
 						>FAQ</a
 					>
@@ -321,6 +299,7 @@
 								class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[var(--accent)] z-10 pointer-events-none"></div>
 							<video
 								class="w-full h-full object-cover bg-[var(--bg-main)]"
+								poster="./assets/videos/videoPoster.jpg"
 								autoplay
 								muted
 								loop
@@ -798,6 +777,7 @@
 					</div>
 					<div class="space-y-4">
 						<details
+							name="faq-accordion"
 							class="group border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm open:border-[var(--accent)] transition-colors">
 							<summary
 								class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-bold text-white select-none">
@@ -824,6 +804,7 @@
 						</details>
 
 						<details
+							name="faq-accordion"
 							class="group border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm open:border-[var(--accent)] transition-colors">
 							<summary
 								class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-bold text-white select-none">
@@ -849,6 +830,7 @@
 						</details>
 
 						<details
+							name="faq-accordion"
 							class="group border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm open:border-[var(--accent)] transition-colors">
 							<summary
 								class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-bold text-white select-none">
@@ -875,6 +857,7 @@
 						</details>
 
 						<details
+							name="faq-accordion"
 							class="group border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm open:border-[var(--accent)] transition-colors">
 							<summary
 								class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-bold text-white select-none">
@@ -901,6 +884,7 @@
 						</details>
 
 						<details
+							name="faq-accordion"
 							class="group border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm open:border-[var(--accent)] transition-colors">
 							<summary
 								class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-bold text-white select-none">
@@ -927,6 +911,7 @@
 						</details>
 
 						<details
+							name="faq-accordion"
 							class="group border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm open:border-[var(--accent)] transition-colors">
 							<summary
 								class="flex items-center justify-between gap-4 p-6 cursor-pointer list-none font-bold text-white select-none">
@@ -1215,36 +1200,14 @@
 				class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
 				<a
 					href="#"
-					class="flex items-center gap-2.5 opacity-80 hover:opacity-100 transition-opacity"
+					class="flex items-center opacity-85 hover:opacity-100 transition-opacity"
 					aria-label="Volver arriba - LabsWork">
-					<svg
-						class="w-6 h-6 text-[var(--accent)]"
-						viewBox="0 0 32 32"
-						fill="none"
-						aria-hidden="true">
-						<rect
-							x="2"
-							y="2"
-							width="28"
-							height="28"
-							rx="4"
-							stroke="currentColor"
-							stroke-width="2" />
-						<path
-							d="M12 8h8M13 8v5.5L8.8 21a2 2 0 0 0 1.75 3h10.9a2 2 0 0 0 1.75-3L19 13.5V8"
-							stroke="#f8fafc"
-							stroke-width="2"
-							stroke-linecap="round"
-							stroke-linejoin="round" />
-						<path
-							d="M11 19h10"
-							stroke="currentColor"
-							stroke-width="2"
-							stroke-linecap="round" />
-					</svg>
-					<span class="font-bold tracking-tighter text-lg text-white uppercase"
-						>Labs<span class="text-[var(--accent)]">Work</span></span
-					>
+					<img
+						src="./assets/logo.png"
+						alt="LabsWork"
+						width="466"
+						height="214"
+						class="h-10 w-auto object-contain drop-shadow-[0_2px_8px_rgba(59,130,246,0.2)]" />
 				</a>
 				<div
 					class="text-[11px] font-mono text-[var(--text-muted)] tracking-wider text-center md:text-right">
@@ -1252,98 +1215,6 @@
 				</div>
 			</div>
 		</footer>
-		<script>
-			document.getElementById("year").textContent = new Date().getFullYear();
-
-			const menuToggle = document.getElementById("menu-toggle");
-			const mobileMenu = document.getElementById("mobile-menu");
-			const menuIconOpen = document.getElementById("menu-icon-open");
-			const menuIconClose = document.getElementById("menu-icon-close");
-
-			if (menuToggle && mobileMenu && menuIconOpen && menuIconClose) {
-				const setMenuOpen = (isOpen) => {
-					mobileMenu.classList.toggle("hidden", !isOpen);
-					menuToggle.setAttribute("aria-expanded", String(isOpen));
-					menuToggle.setAttribute(
-						"aria-label",
-						isOpen ? "Cerrar menú de navegación" : "Abrir menú de navegación",
-					);
-					menuIconOpen.classList.toggle("hidden", isOpen);
-					menuIconClose.classList.toggle("hidden", !isOpen);
-				};
-
-				menuToggle.addEventListener("click", () => {
-					const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-					setMenuOpen(!isOpen);
-				});
-
-				mobileMenu.querySelectorAll("a").forEach((link) => {
-					link.addEventListener("click", () => setMenuOpen(false));
-				});
-
-				document.addEventListener("keydown", (event) => {
-					if (event.key === "Escape") {
-						setMenuOpen(false);
-					}
-				});
-			}
-
-			const contactForm = document.getElementById("contact-form");
-			const contactSubmit = document.getElementById("contact-submit");
-			const formStatus = document.getElementById("form-status");
-
-			if (contactForm && contactSubmit && formStatus) {
-				const statusBaseClasses = "p-4 border text-sm rounded-sm";
-				const showStatus = (message, isSuccess) => {
-					formStatus.textContent = message;
-					formStatus.className = isSuccess
-						? `${statusBaseClasses} bg-emerald-950/50 border-emerald-500/50 text-emerald-300`
-						: `${statusBaseClasses} bg-red-950/50 border-red-500/50 text-red-300`;
-				};
-
-				contactForm.addEventListener("submit", async (event) => {
-					event.preventDefault();
-
-					const defaultButtonText = contactSubmit.textContent;
-					contactSubmit.disabled = true;
-					contactSubmit.textContent = "Enviando solicitud...";
-					formStatus.className = "hidden";
-
-					try {
-						const payload = Object.fromEntries(new FormData(contactForm));
-						const response = await fetch(contactForm.action, {
-							method: "POST",
-							headers: {
-								"Content-Type": "application/json",
-								Accept: "application/json",
-							},
-							body: JSON.stringify(payload),
-						});
-						const result = await response.json();
-
-						if (response.ok && result.success) {
-							showStatus(
-								"Solicitud enviada correctamente. Nuestro equipo técnico se pondrá en contacto a la brevedad.",
-								true,
-							);
-							contactForm.reset();
-						} else {
-							showStatus(
-								"No pudimos procesar tu solicitud. Por favor, intenta nuevamente o escríbenos por WhatsApp.",
-								false,
-							);
-						}
-					} catch {
-						showStatus(
-							"Error de conexión al enviar el formulario. Verifica tu internet o contáctanos por WhatsApp.",
-							false,
-						);
-					} finally {
-						contactSubmit.disabled = false;
-						contactSubmit.textContent = defaultButtonText;
-					}
-				});
-			}
-		</script>
+		<script src="./js/index.js" defer></script>
 	</body>
 </html>
