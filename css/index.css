@@ -13,6 +13,11 @@
 	--border-color: #334155;
 }
 
+html {
+	scroll-behavior: smooth;
+	scroll-padding-top: 5rem;
+}
+
 body {
 	background-color: var(--bg-main);
 	color: var(--text-main);

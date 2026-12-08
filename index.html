@@ -14,14 +14,14 @@
 
 		<meta
 			name="keywords"
-			content="servicio técnico, reparación de precisión, microsoldadura, equipos de laboratorio, mecanizado CNC, electrónica especializada, Luis Guillon, Buenos Aires" />
+			content="servicio técnico, reparación de precisión, microsoldadura, equipos de laboratorio, mecanizado CNC, electrónica especializada, Luis Guillón, Buenos Aires" />
 
 		<meta name="author" content="LabsWork" />
 		<meta name="robots" content="index, follow" />
 		<meta name="language" content="Spanish" />
 
 		<meta name="geo.region" content="AR-B" />
-		<meta name="geo.placename" content="Luis Guillon" />
+		<meta name="geo.placename" content="Luis Guillón" />
 		<meta name="geo.position" content="-34.8085;-58.4521" />
 		<meta name="ICBM" content="-34.8085, -58.4521" />
 
@@ -73,7 +73,7 @@
 						>LabsWork</span
 					>
 				</div>
-				<nav class="hidden md:flex items-center gap-8">
+				<nav class="hidden md:flex items-center gap-8" aria-label="Navegación principal">
 					<a
 						class="text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
 						href="#about"
@@ -95,7 +95,43 @@
 						>CONTÁCTANOS</a
 					>
 				</nav>
+				<button
+					id="menu-toggle"
+					type="button"
+					class="md:hidden inline-flex items-center justify-center p-2 rounded-sm border border-[var(--border-color)] text-[var(--text-main)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors"
+					aria-expanded="false"
+					aria-controls="mobile-menu"
+					aria-label="Abrir menú de navegación">
+					<span id="menu-icon" class="material-symbols-outlined text-2xl"
+						>menu</span
+					>
+				</button>
 			</div>
+			<nav
+				id="mobile-menu"
+				class="hidden md:hidden border-t border-[var(--border-color)] bg-[var(--bg-main)] px-6 py-4 space-y-3"
+				aria-label="Navegación móvil">
+				<a
+					class="block py-2 text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
+					href="#about"
+					>Sobre Nosotros</a
+				>
+				<a
+					class="block py-2 text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
+					href="#services"
+					>Servicios</a
+				>
+				<a
+					class="block py-2 text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors"
+					href="#how-we-work"
+					>Cómo Trabajamos</a
+				>
+				<a
+					class="block w-full text-center px-5 py-3 bg-[var(--accent)] text-white text-sm font-bold rounded-sm hover:bg-[var(--accent-glow)] transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)]"
+					href="#contact"
+					>CONTÁCTANOS</a
+				>
+			</nav>
 		</header>
 		<main>
 			<section
@@ -143,32 +179,35 @@
 					</div>
 					<div class="relative">
 						<div
-							class="aspect-square bg-[var(--bg-alt)] border border-[var(--border-color)] flex items-center justify-center p-12 relative overflow-hidden">
+							class="aspect-video bg-[var(--bg-alt)] border border-[var(--border-color)] p-2 relative overflow-hidden shadow-[0_20px_50px_-15px_rgba(0,0,0,0.6)]">
 							<div
-								class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[var(--accent)]"></div>
+								class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[var(--accent)] z-10 pointer-events-none"></div>
 							<div
-								class="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-[var(--accent)]"></div>
+								class="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-[var(--accent)] z-10 pointer-events-none"></div>
 							<div
-								class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[var(--accent)]"></div>
+								class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[var(--accent)] z-10 pointer-events-none"></div>
 							<div
-								class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[var(--accent)]"></div>
-							<div
-								class="w-full h-full border border-dashed border-[var(--border-color)] opacity-50 flex flex-col items-center justify-center text-[var(--text-muted)] bg-[var(--bg-main)]/50">
-								<span
-									class="material-symbols-outlined text-8xl mb-4 text-[var(--accent)] opacity-80"
-									>biotech</span
-								>
-								<span
-									class="font-mono text-xs uppercase tracking-wider text-blue-300/70"
-									>[ Marcador_Visualizacion_Equipo ]</span
-								>
-							</div>
+								class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[var(--accent)] z-10 pointer-events-none"></div>
+							<video
+								class="w-full h-full object-cover bg-[var(--bg-main)]"
+								autoplay
+								muted
+								loop
+								playsinline
+								controls
+								preload="metadata"
+								aria-label="Video de presentación de LabsWork sobre reparación y mantenimiento de equipos de laboratorio">
+								<source src="./assets/videos/videoPagina.mp4" type="video/mp4" />
+								Tu navegador no admite la reproducción de video HTML5.
+							</video>
 						</div>
 						<div
-							class="absolute -bottom-6 -left-6 bg-[var(--accent)] text-white p-6 hidden md:block border border-blue-400 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.5)]">
-							<div class="text-4xl font-bold font-mono">20+</div>
+							class="mt-5 inline-flex items-center gap-4 bg-[var(--accent)] text-white px-6 py-4 border border-blue-400 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.5)]">
+							<div class="text-3xl md:text-4xl font-bold font-mono leading-none">
+								20+
+							</div>
 							<div
-								class="text-[10px] uppercase font-bold tracking-widest opacity-80">
+								class="text-[10px] uppercase font-bold tracking-widest opacity-90">
 								Años de Experiencia
 							</div>
 						</div>
@@ -181,15 +220,15 @@
 				<div class="max-w-7xl mx-auto px-6">
 					<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 						<div class="space-y-6">
-							<h2
+							<p
 								class="text-sm font-bold text-[var(--accent)] tracking-[0.2em] uppercase">
 								Sobre Nuestro Laboratorio
-							</h2>
-							<h3 class="text-4xl font-bold text-white">
+							</p>
+							<h2 class="text-4xl font-bold text-white">
 								Especializados en la Recuperación de Circuitos Complejos
-							</h3>
+							</h2>
 							<p class="text-[var(--text-muted)] leading-relaxed">
-								En Labswork, entendemos que el tiempo de inactividad de un
+								En LabsWork, entendemos que el tiempo de inactividad de un
 								equipo crítico no es una opción. Nuestro taller nació con la
 								misión de ofrecer soluciones de reparación a nivel de
 								componentes. Combinamos ingeniería inversa, diagnóstico avanzado
@@ -213,7 +252,7 @@
 									class="material-symbols-outlined text-4xl text-[var(--accent)] mb-4"
 									>verified</span
 								>
-								<h4 class="font-bold mb-2 text-white">Certificado</h4>
+								<h3 class="font-bold mb-2 text-white">Certificado</h3>
 								<p class="text-xs text-[var(--text-muted)]">
 									Procesos estandarizados y diagnósticos avalados por expertos
 									en la materia.
@@ -225,7 +264,7 @@
 									class="material-symbols-outlined text-4xl text-[var(--accent)] mb-4"
 									>speed</span
 								>
-								<h4 class="font-bold mb-2 text-white">Eficiente</h4>
+								<h3 class="font-bold mb-2 text-white">Eficiente</h3>
 								<p class="text-xs text-[var(--text-muted)]">
 									Tiempos de respuesta optimizados para minimizar el impacto en
 									tu operación.
@@ -238,13 +277,13 @@
 			<section class="py-24 bg-[var(--bg-main)]" id="services">
 				<div class="max-w-7xl mx-auto px-6">
 					<div class="mb-16 text-center">
-						<h2
+						<p
 							class="text-sm font-bold text-[var(--accent)] tracking-[0.2em] uppercase mb-4">
 							Competencias Principales
-						</h2>
-						<h3 class="text-4xl font-bold text-white">
+						</p>
+						<h2 class="text-4xl font-bold text-white">
 							Nuestros Servicios Especializados
-						</h3>
+						</h2>
 					</div>
 
 					<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -261,9 +300,9 @@
 								class="material-symbols-outlined text-5xl mb-6 text-[var(--accent)] group-hover:scale-110 transition-transform duration-300"
 								>science</span
 							>
-							<h4 class="text-xl font-bold mb-4 uppercase text-white">
+							<h3 class="text-xl font-bold mb-4 uppercase text-white">
 								Equipos de Laboratorio
-							</h4>
+							</h3>
 							<p class="text-sm text-[var(--text-muted)] leading-relaxed mb-6">
 								Reparación, mantenimiento preventivo y correctivo de
 								instrumental de laboratorio general y analítico, asegurando su
@@ -286,9 +325,9 @@
 								class="material-symbols-outlined text-5xl mb-6 text-[var(--accent)] group-hover:scale-110 transition-transform duration-300"
 								>precision_manufacturing</span
 							>
-							<h4 class="text-xl font-bold mb-4 uppercase text-white">
+							<h3 class="text-xl font-bold mb-4 uppercase text-white">
 								Fabricación de Piezas
-							</h4>
+							</h3>
 							<p class="text-sm text-[var(--text-muted)] leading-relaxed mb-6">
 								Diseño y producción de repuestos a medida o discontinuados
 								mediante mecanizado CNC, torno tradicional e impresión 3D de
@@ -311,9 +350,9 @@
 								class="material-symbols-outlined text-5xl mb-6 text-[var(--accent)] group-hover:scale-110 transition-transform duration-300"
 								>memory</span
 							>
-							<h4 class="text-xl font-bold mb-4 uppercase text-white">
+							<h3 class="text-xl font-bold mb-4 uppercase text-white">
 								Electrónica
-							</h4>
+							</h3>
 							<p class="text-sm text-[var(--text-muted)] leading-relaxed mb-6">
 								Microsoldadura, reparación de placas PCB y recuperación de
 								firmware para dispositivos electrónicos especializados.
@@ -335,9 +374,9 @@
 								class="material-symbols-outlined text-5xl mb-6 text-[var(--accent)] group-hover:scale-110 transition-transform duration-300"
 								>model_training</span
 							>
-							<h4 class="text-xl font-bold mb-4 uppercase text-white">
+							<h3 class="text-xl font-bold mb-4 uppercase text-white">
 								Puesta en Marcha y Asesoría
-							</h4>
+							</h3>
 							<p class="text-sm text-[var(--text-muted)] leading-relaxed mb-6">
 								Asesoramiento técnico especializado, instalación, ajuste inicial
 								y capacitación operativa para nuevos equipamientos.
@@ -355,28 +394,28 @@
 					class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-[var(--accent)] to-transparent opacity-30"></div>
 				<div class="max-w-7xl mx-auto px-6">
 					<div class="mb-16">
-						<h2
+						<p
 							class="text-sm font-bold text-[var(--accent)] tracking-[0.2em] uppercase mb-4">
 							Protocolo Operativo
-						</h2>
-						<h3 class="text-4xl font-bold text-white">
+						</p>
+						<h2 class="text-4xl font-bold text-white">
 							El Proceso de Reparación
-						</h3>
+						</h2>
 					</div>
-					<div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative">
+					<div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative isolate">
 						<div
-							class="hidden md:block absolute top-[2.5rem] left-0 w-full h-px bg-[var(--border-color)] -z-10"></div>
+							class="hidden md:block absolute top-6 left-0 w-full h-px bg-[var(--border-color)] z-0 pointer-events-none"></div>
 
-						<div class="space-y-4 group">
+						<div class="space-y-4 group relative z-10">
 							<div class="bg-[var(--bg-alt)] w-fit pr-4">
 								<div
 									class="text-5xl font-mono font-bold text-[var(--border-color)] group-hover:text-[var(--accent)] transition-colors">
 									01
 								</div>
 							</div>
-							<h4 class="text-xl font-bold text-white">
+							<h3 class="text-xl font-bold text-white">
 								Recepción y Evaluación
-							</h4>
+							</h3>
 							<p class="text-sm text-[var(--text-muted)]">
 								Ingreso seguro del equipo, documentación de su estado general y
 								registro detallado de los síntomas o fallas reportadas por el
@@ -384,14 +423,14 @@
 							</p>
 						</div>
 
-						<div class="space-y-4 group">
+						<div class="space-y-4 group relative z-10">
 							<div class="bg-[var(--bg-alt)] w-fit pr-4">
 								<div
 									class="text-5xl font-mono font-bold text-[var(--border-color)] group-hover:text-[var(--accent)] transition-colors">
 									02
 								</div>
 							</div>
-							<h4 class="text-xl font-bold text-white">Diagnóstico</h4>
+							<h3 class="text-xl font-bold text-white">Diagnóstico</h3>
 							<p class="text-sm text-[var(--text-muted)]">
 								Análisis exhaustivo del sistema, abarcando tanto la mecánica
 								como la electrónica, para identificar la causa raíz del problema
@@ -399,14 +438,14 @@
 							</p>
 						</div>
 
-						<div class="space-y-4 group">
+						<div class="space-y-4 group relative z-10">
 							<div class="bg-[var(--bg-alt)] w-fit pr-4">
 								<div
 									class="text-5xl font-mono font-bold text-[var(--border-color)] group-hover:text-[var(--accent)] transition-colors">
 									03
 								</div>
 							</div>
-							<h4 class="text-xl font-bold text-white">Intervención Técnica</h4>
+							<h3 class="text-xl font-bold text-white">Intervención Técnica</h3>
 							<p class="text-sm text-[var(--text-muted)]">
 								Mantenimiento correctivo, limpieza profunda, reacondicionamiento
 								o reemplazo de componentes defectuosos aplicando la técnica
@@ -414,14 +453,14 @@
 							</p>
 						</div>
 
-						<div class="space-y-4 group">
+						<div class="space-y-4 group relative z-10">
 							<div class="bg-[var(--bg-alt)] w-fit pr-4">
 								<div
 									class="text-5xl font-mono font-bold text-[var(--border-color)] group-hover:text-[var(--accent)] transition-colors">
 									04
 								</div>
 							</div>
-							<h4 class="text-xl font-bold text-white">Control de Calidad</h4>
+							<h3 class="text-xl font-bold text-white">Control de Calidad</h3>
 							<p class="text-sm text-[var(--text-muted)]">
 								Pruebas de funcionamiento integral para verificar que el equipo
 								opere de manera estable, segura y haya recuperado su rendimiento
@@ -436,13 +475,13 @@
 					<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
 						<div class="lg:col-span-5 space-y-8">
 							<div>
-								<h2
+								<p
 									class="text-sm font-bold text-[var(--accent)] tracking-[0.2em] uppercase mb-4">
 									Ponte en Contacto
-								</h2>
-								<h3 class="text-4xl font-bold text-white leading-tight">
+								</p>
+								<h2 class="text-4xl font-bold text-white leading-tight">
 									¿Listo para restaurar tu equipo?
-								</h3>
+								</h2>
 							</div>
 							<p class="text-[var(--text-muted)] leading-relaxed">
 								Nuestros técnicos están disponibles para reparaciones urgentes y
@@ -471,11 +510,11 @@
 										>location_on</span
 									>
 									<div>
-										<h5 class="font-bold text-sm text-white">
+										<h3 class="font-bold text-sm text-white">
 											Taller Principal
-										</h5>
+										</h3>
 										<p class="text-xs text-[var(--text-muted)]">
-											Juan de Garay 1973, Luis Guillon, Buenos Aires, Argentina.
+											Juan de Garay 1973, Luis Guillón, Buenos Aires, Argentina.
 										</p>
 									</div>
 								</div>
@@ -485,9 +524,9 @@
 										>mail</span
 									>
 									<div>
-										<h5 class="font-bold text-sm text-white">
+										<h3 class="font-bold text-sm text-white">
 											Soporte por Correo
-										</h5>
+										</h3>
 										<p class="text-xs text-[var(--text-muted)]">
 											service.labswork@gmail.com
 										</p>
@@ -512,18 +551,21 @@
 									<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 										<div class="space-y-2">
 											<label
-												class="text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
+												for="contact-name"
+												class="block text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
 												>Nombre Completo</label
 											>
 											<input
+												id="contact-name"
 												class="w-full bg-[var(--bg-main)] border border-[var(--border-color)] text-white px-4 py-3 text-sm focus:ring-1 focus:ring-[var(--accent)] focus:border-[var(--accent)] placeholder-slate-600 outline-none transition-all"
 												name="name"
 												placeholder="Juan Pérez"
 												type="text"
+												autocomplete="name"
 												required
 												oninvalid="
 													this.setCustomValidity(
-														'Por favor, ingresá tu nombre completo.',
+														'Por favor, ingresa tu nombre completo.',
 													)
 												"
 												oninput="this.setCustomValidity('')" />
@@ -531,18 +573,21 @@
 
 										<div class="space-y-2">
 											<label
-												class="text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
+												for="contact-email"
+												class="block text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
 												>Correo Electrónico</label
 											>
 											<input
+												id="contact-email"
 												class="w-full bg-[var(--bg-main)] border border-[var(--border-color)] text-white px-4 py-3 text-sm focus:ring-1 focus:ring-[var(--accent)] focus:border-[var(--accent)] placeholder-slate-600 outline-none transition-all"
 												name="email"
 												placeholder="juan@empresa.com"
 												type="email"
+												autocomplete="email"
 												required
 												oninvalid="
 													this.setCustomValidity(
-														'Por favor, ingresá un correo electrónico válido.',
+														'Por favor, ingresa un correo electrónico válido.',
 													)
 												"
 												oninput="this.setCustomValidity('')" />
@@ -550,18 +595,21 @@
 
 										<div class="space-y-2">
 											<label
-												class="text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
+												for="contact-phone"
+												class="block text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
 												>Teléfono</label
 											>
 											<input
+												id="contact-phone"
 												class="w-full bg-[var(--bg-main)] border border-[var(--border-color)] text-white px-4 py-3 text-sm focus:ring-1 focus:ring-[var(--accent)] focus:border-[var(--accent)] placeholder-slate-600 outline-none transition-all"
 												name="phone"
 												placeholder="11 1234-5678"
 												type="tel"
+												autocomplete="tel"
 												required
 												oninvalid="
 													this.setCustomValidity(
-														'Por favor, ingresá tu número de teléfono.',
+														'Por favor, ingresa tu número de teléfono.',
 													)
 												"
 												oninput="this.setCustomValidity('')" />
@@ -569,10 +617,12 @@
 
 										<div class="space-y-2">
 											<label
-												class="text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
+												for="contact-equipment"
+												class="block text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
 												>Tipo de Equipo</label
 											>
 											<input
+												id="contact-equipment"
 												class="w-full bg-[var(--bg-main)] border border-[var(--border-color)] text-white px-4 py-3 text-sm focus:ring-1 focus:ring-[var(--accent)] focus:border-[var(--accent)] placeholder-slate-600 outline-none transition-all"
 												name="equipment"
 												placeholder="ej. Centrífuga Biomédica"
@@ -580,7 +630,7 @@
 												required
 												oninvalid="
 													this.setCustomValidity(
-														'Por favor, especificá el tipo de equipo a reparar.',
+														'Por favor, especifica el tipo de equipo a reparar.',
 													)
 												"
 												oninput="this.setCustomValidity('')" />
@@ -589,10 +639,12 @@
 
 									<div class="space-y-2">
 										<label
-											class="text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
+											for="contact-problem"
+											class="block text-xs font-bold uppercase tracking-wider text-[var(--accent)]"
 											>Descripción del Problema</label
 										>
 										<textarea
+											id="contact-problem"
 											class="w-full bg-[var(--bg-main)] border border-[var(--border-color)] text-white px-4 py-3 text-sm focus:ring-1 focus:ring-[var(--accent)] focus:border-[var(--accent)] placeholder-slate-600 resize-none outline-none transition-all"
 											name="problem"
 											placeholder="Describe la falla técnica..."
@@ -600,7 +652,7 @@
 											required
 											oninvalid="
 												this.setCustomValidity(
-													'Por favor, contanos brevemente cuál es el problema del equipo.',
+													'Por favor, cuéntanos brevemente cuál es el problema del equipo.',
 												)
 											"
 											oninput="this.setCustomValidity('')"></textarea>
@@ -624,7 +676,7 @@
 				<div
 					class="flex items-center gap-2 opacity-80 hover:opacity-100 transition-opacity">
 					<span class="font-bold tracking-tighter text-lg text-white uppercase"
-						>Labswork</span
+						>LabsWork</span
 					>
 				</div>
 				<div
@@ -633,8 +685,39 @@
 				</div>
 			</div>
 		</footer>
+		<script>
+			document.getElementById("year").textContent = new Date().getFullYear();
+
+			const menuToggle = document.getElementById("menu-toggle");
+			const mobileMenu = document.getElementById("mobile-menu");
+			const menuIcon = document.getElementById("menu-icon");
+
+			if (menuToggle && mobileMenu && menuIcon) {
+				const setMenuOpen = (isOpen) => {
+					mobileMenu.classList.toggle("hidden", !isOpen);
+					menuToggle.setAttribute("aria-expanded", String(isOpen));
+					menuToggle.setAttribute(
+						"aria-label",
+						isOpen ? "Cerrar menú de navegación" : "Abrir menú de navegación",
+					);
+					menuIcon.textContent = isOpen ? "close" : "menu";
+				};
+
+				menuToggle.addEventListener("click", () => {
+					const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+					setMenuOpen(!isOpen);
+				});
+
+				mobileMenu.querySelectorAll("a").forEach((link) => {
+					link.addEventListener("click", () => setMenuOpen(false));
+				});
+
+				document.addEventListener("keydown", (event) => {
+					if (event.key === "Escape") {
+						setMenuOpen(false);
+					}
+				});
+			}
+		</script>
 	</body>
-	<script>
-		document.getElementById("year").textContent = new Date().getFullYear();
-	</script>
 </html>

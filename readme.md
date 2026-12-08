@@ -24,8 +24,14 @@ El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), des
 ## 📁 Estructura del Proyecto
 
 ```text
+├── assets/
+│   ├── logo.ico             # Favicon del sitio
+│   ├── logo.jpeg            # Imagen de marca para redes sociales
+│   └── videos/
+│       └── videoPagina.mp4  # Video de presentación en la sección principal
 ├── css/
-│   └── index.css      # Variables globales y estilos personalizados (scrollbar)
-├── index.html         # Estructura principal de la página
-├── LICENSE            # Licencia MIT
-└── README.md          # Documentación del proyecto
+│   └── index.css            # Variables globales y estilos personalizados
+├── index.html               # Estructura principal de la página
+├── LICENSE                  # Licencia MIT
+└── readme.md                # Documentación del proyecto
+```
