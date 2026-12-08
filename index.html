@@ -602,7 +602,7 @@
 							</p>
 							<a
 								class="flex items-center justify-center gap-3 w-full py-6 bg-[#25D366] text-white rounded-sm hover:bg-[#128C7E] transition-all shadow-[0_0_20px_rgba(37,211,102,0.2)]"
-								href="https://wa.me/5491132275161"
+								href="https://wa.me/5491132275161?text=Hola%20LabsWork%2C%20quisiera%20consultar%20por%20el%20servicio%20t%C3%A9cnico%20de%20un%20equipo."
 								target="_blank"
 								rel="noopener noreferrer">
 								<svg
@@ -626,8 +626,11 @@
 								</div>
 							</a>
 							<div class="space-y-4 pt-4">
-								<div
-									class="flex items-start gap-4 p-4 border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm">
+								<a
+									class="flex items-start gap-4 p-4 border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm hover:border-[var(--accent)] transition-colors group"
+									href="https://www.google.com/maps/search/?api=1&amp;query=Juan+de+Garay+1973%2C+Luis+Guill%C3%B3n%2C+Buenos+Aires%2C+Argentina"
+									target="_blank"
+									rel="noopener noreferrer">
 									<svg
 										class="w-6 h-6 shrink-0 text-[var(--accent)]"
 										viewBox="0 0 24 24"
@@ -641,16 +644,17 @@
 										<circle cx="12" cy="10" r="3" />
 									</svg>
 									<div>
-										<h3 class="font-bold text-sm text-white">
+										<h3 class="font-bold text-sm text-white group-hover:text-[var(--accent)] transition-colors">
 											Taller Principal
 										</h3>
 										<p class="text-xs text-[var(--text-muted)]">
 											Juan de Garay 1973, Luis Guillón, Buenos Aires, Argentina.
 										</p>
 									</div>
-								</div>
-								<div
-									class="flex items-start gap-4 p-4 border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm">
+								</a>
+								<a
+									class="flex items-start gap-4 p-4 border border-[var(--border-color)] bg-[var(--bg-card)] rounded-sm hover:border-[var(--accent)] transition-colors group"
+									href="mailto:service.labswork@gmail.com">
 									<svg
 										class="w-6 h-6 shrink-0 text-[var(--accent)]"
 										viewBox="0 0 24 24"
@@ -664,14 +668,14 @@
 										<path d="M22 7l-10 6L2 7" />
 									</svg>
 									<div>
-										<h3 class="font-bold text-sm text-white">
+										<h3 class="font-bold text-sm text-white group-hover:text-[var(--accent)] transition-colors">
 											Soporte por Correo
 										</h3>
 										<p class="text-xs text-[var(--text-muted)]">
 											service.labswork@gmail.com
 										</p>
 									</div>
-								</div>
+								</a>
 							</div>
 						</div>
 						<div class="lg:col-span-7">
@@ -680,13 +684,29 @@
 								<div
 									class="absolute inset-0 border border-[var(--accent)] opacity-20 pointer-events-none"></div>
 								<form
+									id="contact-form"
 									action="https://api.web3forms.com/submit"
 									method="POST"
 									class="space-y-6 relative z-10">
 									<input
 										type="hidden"
 										name="access_key"
-										value="ab335924-f3eb-4679-81a0-4006314046bd" />
+										value="b556b1a5-8c26-4d0c-9a19-3b75975464ff" />
+									<input
+										type="hidden"
+										name="subject"
+										value="Nueva solicitud de reparación - LabsWork" />
+									<input
+										type="hidden"
+										name="from_name"
+										value="LabsWork Web" />
+									<input
+										type="checkbox"
+										name="botcheck"
+										class="hidden"
+										tabindex="-1"
+										autocomplete="off"
+										aria-hidden="true" />
 
 									<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 										<div class="space-y-2">
@@ -786,7 +806,7 @@
 										<textarea
 											id="contact-problem"
 											class="w-full bg-[var(--bg-main)] border border-[var(--border-color)] text-white px-4 py-3 text-sm focus:ring-1 focus:ring-[var(--accent)] focus:border-[var(--accent)] placeholder-slate-600 resize-none outline-none transition-all"
-											name="problem"
+											name="message"
 											placeholder="Describe la falla técnica..."
 											rows="4"
 											required
@@ -799,10 +819,16 @@
 									</div>
 
 									<button
-										class="w-full py-5 bg-[var(--accent)] text-white font-bold tracking-widest uppercase hover:bg-[var(--accent-glow)] transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)] hover:shadow-[0_0_25px_rgba(59,130,246,0.5)]"
+										id="contact-submit"
+										class="w-full py-5 bg-[var(--accent)] text-white font-bold tracking-widest uppercase hover:bg-[var(--accent-glow)] transition-all shadow-[0_0_15px_rgba(59,130,246,0.3)] hover:shadow-[0_0_25px_rgba(59,130,246,0.5)] disabled:opacity-60 disabled:cursor-not-allowed"
 										type="submit">
 										Enviar Solicitud de Reparación
 									</button>
+									<div
+										id="form-status"
+										class="hidden p-4 border text-sm rounded-sm"
+										role="status"
+										aria-live="polite"></div>
 								</form>
 							</div>
 						</div>
@@ -857,6 +883,63 @@
 				document.addEventListener("keydown", (event) => {
 					if (event.key === "Escape") {
 						setMenuOpen(false);
+					}
+				});
+			}
+
+			const contactForm = document.getElementById("contact-form");
+			const contactSubmit = document.getElementById("contact-submit");
+			const formStatus = document.getElementById("form-status");
+
+			if (contactForm && contactSubmit && formStatus) {
+				const statusBaseClasses = "p-4 border text-sm rounded-sm";
+				const showStatus = (message, isSuccess) => {
+					formStatus.textContent = message;
+					formStatus.className = isSuccess
+						? `${statusBaseClasses} bg-emerald-950/50 border-emerald-500/50 text-emerald-300`
+						: `${statusBaseClasses} bg-red-950/50 border-red-500/50 text-red-300`;
+				};
+
+				contactForm.addEventListener("submit", async (event) => {
+					event.preventDefault();
+
+					const defaultButtonText = contactSubmit.textContent;
+					contactSubmit.disabled = true;
+					contactSubmit.textContent = "Enviando solicitud...";
+					formStatus.className = "hidden";
+
+					try {
+						const payload = Object.fromEntries(new FormData(contactForm));
+						const response = await fetch(contactForm.action, {
+							method: "POST",
+							headers: {
+								"Content-Type": "application/json",
+								Accept: "application/json",
+							},
+							body: JSON.stringify(payload),
+						});
+						const result = await response.json();
+
+						if (response.ok && result.success) {
+							showStatus(
+								"Solicitud enviada correctamente. Nuestro equipo técnico se pondrá en contacto a la brevedad.",
+								true,
+							);
+							contactForm.reset();
+						} else {
+							showStatus(
+								"No pudimos procesar tu solicitud. Por favor, intenta nuevamente o escríbenos por WhatsApp.",
+								false,
+							);
+						}
+					} catch {
+						showStatus(
+							"Error de conexión al enviar el formulario. Verifica tu internet o contáctanos por WhatsApp.",
+							false,
+						);
+					} finally {
+						contactSubmit.disabled = false;
+						contactSubmit.textContent = defaultButtonText;
 					}
 				});
 			}
