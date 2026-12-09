@@ -1,10 +1,10 @@
-# LabsWork - Landing Page 🔬
+# LabsWork - Landing Page 
 
 Una landing page moderna, responsiva y orientada a la conversión para un Laboratorio de Reparación de Precisión y Equipos de Alta Tecnología. 
 
 El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), destacando los servicios especializados, la metodología de trabajo y facilitando el contacto directo con los clientes a través de un formulario funcional y un enlace a WhatsApp.
 
-## 🚀 Características Principales
+## Características Principales
 
 * **Diseño Responsivo:** Optimizado para dispositivos móviles, tablets y pantallas de escritorio.
 * **Formulario de Contacto Funcional:** Integrado con Web3Forms para enviar consultas directamente al correo sin necesidad de un backend propio.
@@ -12,7 +12,7 @@ El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), des
 * **Llamados a la Acción (CTA):** Enlace directo a WhatsApp para asistencia instantánea.
 * **Interfaz de Usuario (UI):** Estética "tech" utilizando Tailwind CSS, tipografías monoespaciadas y variables CSS personalizadas.
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 * **HTML5** semántico.
 * **Tailwind CSS v4** (compilado y minificado a CSS estático mediante `@tailwindcss/cli`).
@@ -21,7 +21,7 @@ El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), des
 * **Google Fonts:** `Inter` (texto general) y `JetBrains Mono` (acentos técnicos).
 * **Íconos SVG inline** (sin fuentes externas ni bloqueo de renderizado).
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```text
 ├── assets/
@@ -46,7 +46,7 @@ El sitio está diseñado con un enfoque técnico y minimalista (Dark Theme), des
 └── sitemap.xml              # Mapa del sitio para indexación SEO
 ```
 
-## 🔧 Compilación de estilos
+## Compilación de estilos
 
 Tras modificar clases en `index.html` o estilos en `css/input.css`, regenera `css/index.css` ejecutando:
 
