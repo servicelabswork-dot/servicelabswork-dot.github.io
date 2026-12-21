@@ -326,24 +326,6 @@
 }
 
 /* ==========================================================================
-   COMPARADOR INTERACTIVO ANTES / DESPUÉS (DIAGNÓSTICO VS RESTAURADO)
-   ========================================================================== */
-.compare-stage {
-	position: relative;
-	user-select: none;
-	touch-action: pan-y;
-}
-
-.compare-before-layer {
-	clip-path: inset(0 calc(100% - var(--split, 50%)) 0 0);
-}
-
-.compare-divider {
-	left: var(--split, 50%);
-	transform: translateX(-50%);
-}
-
-/* ==========================================================================
    LÍNEA DE TIEMPO DEL PROCESO CON PULSO DE CIRCUITO
    ========================================================================== */
 .circuit-rail {
